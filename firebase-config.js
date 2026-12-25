@@ -14,7 +14,7 @@ export const firebaseConfig = {
 // ---------------------------------------------------------------------------
 // Program details — edit these to reuse this site for a future event
 // ---------------------------------------------------------------------------
-export const PROGRAM_NAME = "Kingdom Conference 2026";
+export const PROGRAM_NAME = "Musical Ministrations 2026";
 export const ORG_NAME = "Kingdom Gospel Mission Incorporated";
 export const CAPACITY = 1000;
 
